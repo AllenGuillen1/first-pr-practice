@@ -1,7 +1,7 @@
 # First PR Practice
 
 A small sandbox repo for practicing the Git and GitHub pull request workflow:
-branching, commiting changes, and opening pull reqeusts.
+branching, committing changes, and opening pull requests.
 
 ## What's here
 
